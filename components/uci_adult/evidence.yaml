@@ -1,0 +1,24 @@
+synthetic: true
+environments:
+  dev:
+    row_count: 1200
+    smoke_tests_passed: passed
+    unit_tests_passed: passed
+    code_review_approved: "synthetic-reviewer"
+    dbt_tests: passed
+  sit:
+    row_count: 1500
+    integration_tests_passed: passed
+    data_quality_checks: passed
+    tech_lead_approval: "synthetic-tech-lead"
+    dbt_tests: passed
+  uat:
+    row_count: 2000
+    uat_sign_off: "synthetic-product-owner"
+    performance_tests_passed: passed
+    security_scan_passed: passed
+    change_approval_board: "synthetic-cab"
+    dbt_tests: passed
+  prod:
+    row_count: 5000
+    dbt_tests: passed

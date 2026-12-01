@@ -1,0 +1,274 @@
+{
+  "dataset": "uci_adult",
+  "component": "components/uci_adult/component.yaml",
+  "status": "success",
+  "deployments": {
+    "dev": {
+      "component_path": "components/uci_adult/component.yaml",
+      "environment": "dev",
+      "start_time": "2026-12-01T10:16:56.571730",
+      "stages": {
+        "pre_deployment": "success",
+        "deployment": "success",
+        "smoke_test": "success",
+        "gate_evaluation": "passed",
+        "provenance": "recorded"
+      },
+      "artifact_location": "environments/dev/pipelines/uci_adult_ingest_v1.0.0.json",
+      "status": "success",
+      "end_time": "2026-12-01T10:16:56.581972",
+      "eligible_for_promotion": true
+    },
+    "sit": {
+      "component": "uci_adult_ingest",
+      "from_environment": "dev",
+      "to_environment": "sit",
+      "start_time": "2026-12-01T10:16:56.582415",
+      "status": "success",
+      "deployment": {
+        "component_path": "components/uci_adult/component.yaml",
+        "environment": "sit",
+        "start_time": "2026-12-01T10:16:56.591832",
+        "stages": {
+          "pre_deployment": "success",
+          "deployment": "success",
+          "smoke_test": "success",
+          "gate_evaluation": "passed",
+          "provenance": "recorded"
+        },
+        "artifact_location": "environments/sit/pipelines/uci_adult_ingest_v1.0.0.json",
+        "status": "success",
+        "end_time": "2026-12-01T10:16:56.601607",
+        "eligible_for_promotion": true
+      },
+      "end_time": "2026-12-01T10:16:56.601618"
+    },
+    "uat": {
+      "component": "uci_adult_ingest",
+      "from_environment": "sit",
+      "to_environment": "uat",
+      "start_time": "2026-12-01T10:16:56.602066",
+      "status": "success",
+      "deployment": {
+        "component_path": "components/uci_adult/component.yaml",
+        "environment": "uat",
+        "start_time": "2026-12-01T10:16:56.611306",
+        "stages": {
+          "pre_deployment": "success",
+          "deployment": "success",
+          "smoke_test": "success",
+          "gate_evaluation": "passed",
+          "provenance": "recorded"
+        },
+        "artifact_location": "environments/uat/pipelines/uci_adult_ingest_v1.0.0.json",
+        "status": "success",
+        "end_time": "2026-12-01T10:16:56.621623",
+        "eligible_for_promotion": true
+      },
+      "end_time": "2026-12-01T10:16:56.621635"
+    },
+    "prod": {
+      "component": "uci_adult_ingest",
+      "from_environment": "uat",
+      "to_environment": "prod",
+      "start_time": "2026-12-01T10:16:56.622088",
+      "status": "success",
+      "deployment": {
+        "component_path": "components/uci_adult/component.yaml",
+        "environment": "prod",
+        "start_time": "2026-12-01T10:16:56.631573",
+        "stages": {
+          "pre_deployment": "success",
+          "deployment": "success",
+          "smoke_test": "success",
+          "gate_evaluation": "passed",
+          "provenance": "recorded"
+        },
+        "artifact_location": "environments/prod/pipelines/uci_adult_ingest_v1.0.0.json",
+        "status": "success",
+        "end_time": "2026-12-01T10:16:56.641302",
+        "eligible_for_promotion": true
+      },
+      "end_time": "2026-12-01T10:16:56.641312"
+    }
+  },
+  "timestamp": "2026-12-01T10:16:56.641347",
+  "validations": {
+    "component_deployed_to_dev": true,
+    "component_promoted_to_sit": true,
+    "component_promoted_to_uat": true,
+    "component_reached_prod": true,
+    "chain_complete": true
+  },
+  "all_passed": true,
+  "environment_summary": {
+    "dev": {
+      "deployed_components": 5,
+      "total_deployments": 46,
+      "last_deployment": "2026-12-01T10:16:56.581482",
+      "recent_history": [
+        {
+          "timestamp": "2026-12-01T10:14:09.429861",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "dev"
+        },
+        {
+          "timestamp": "2026-12-01T10:15:07.286047",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "dev"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:26.765718",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "dev"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:38.520507",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "dev"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:56.581534",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "dev"
+        }
+      ]
+    },
+    "sit": {
+      "deployed_components": 2,
+      "total_deployments": 15,
+      "last_deployment": "2026-12-01T10:16:56.601147",
+      "recent_history": [
+        {
+          "timestamp": "2026-12-01T10:16:26.785120",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "sit"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:38.531261",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "sit"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:38.541281",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "sit"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:56.591758",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "sit"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:56.601186",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "sit"
+        }
+      ]
+    },
+    "uat": {
+      "deployed_components": 2,
+      "total_deployments": 12,
+      "last_deployment": "2026-12-01T10:16:56.621123",
+      "recent_history": [
+        {
+          "timestamp": "2026-12-01T10:16:26.804346",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "uat"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:38.552681",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "uat"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:38.562710",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "uat"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:56.611239",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "uat"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:56.621167",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "uat"
+        }
+      ]
+    },
+    "prod": {
+      "deployed_components": 1,
+      "total_deployments": 10,
+      "last_deployment": "2026-12-01T10:16:56.640898",
+      "recent_history": [
+        {
+          "timestamp": "2026-12-01T10:16:26.823612",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "prod"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:38.573566",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "prod"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:38.583564",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "prod"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:56.631505",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "prod"
+        },
+        {
+          "timestamp": "2026-12-01T10:16:56.640935",
+          "component": "uci_adult_ingest",
+          "version": "1.0.0",
+          "action": "deployed",
+          "environment": "prod"
+        }
+      ]
+    }
+  }
+}
