@@ -1,0 +1,14 @@
+name: uci_adult_ingest
+type: dbt_project
+description: UCI Adult dataset ingestion and transformation pipeline
+artifact:
+  path: ./artifacts/uci_adult/
+  type: dbt_project
+parameters:
+  models:
+  - adult_income
+target: prod
+smoke_test:
+  run_tests: true
+  type: dbt_test
+version: 1.0.0

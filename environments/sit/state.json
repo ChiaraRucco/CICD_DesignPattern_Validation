@@ -6,8 +6,14 @@
       "deployed_at": "2026-11-23T12:13:26.463451",
       "artifact_path": "environments/sit/pipelines/customer_orders_pipeline_v1.0.0.json",
       "status": "deployed"
+    },
+    "uci_adult_ingest": {
+      "version": "1.0.0",
+      "deployed_at": "2026-12-01T10:16:56.601144",
+      "artifact_path": "environments/sit/pipelines/uci_adult_ingest_v1.0.0.json",
+      "status": "deployed"
     }
   },
-  "deployment_count": 5,
-  "last_deployment": "2026-11-23T12:13:26.463454"
+  "deployment_count": 15,
+  "last_deployment": "2026-12-01T10:16:56.601147"
 }

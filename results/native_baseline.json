@@ -1,0 +1,30 @@
+{
+  "components": [
+    "analytics_dbt",
+    "customer_orders_pipeline",
+    "inventory_sync_pipeline",
+    "ml_training_notebook",
+    "uci_adult_ingest"
+  ],
+  "environments": [
+    "dev",
+    "sit",
+    "uat",
+    "prod"
+  ],
+  "native_github_actions_lines": 485,
+  "native_azure_pipelines_lines": 503,
+  "native_jobs": 20,
+  "eadf_config": {
+    "per_component_config": 174,
+    "shared_catalog_config": 316,
+    "total_config": 490
+  },
+  "duplication_factor_gha_vs_eadf": 0.99,
+  "env_value_restatements_native": 40,
+  "env_value_restatements_eadf": 8,
+  "env_restatement_reduction": 5.0,
+  "github_actions_sha256": "9a82dfcefb7d7ad6606d46233b4b587a55e4128a4d368b304400a68de3f29f42",
+  "azure_pipelines_sha256": "991149ee329efa3233df6bf3ac08d9296a3611d1e162b71ce680baf50fcdd5fd",
+  "timestamp": "2026-12-01T10:16:06.723458"
+}

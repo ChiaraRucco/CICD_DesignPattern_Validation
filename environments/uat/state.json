@@ -7,8 +7,14 @@
       "artifact_path": "environments/uat/pipelines/customer_orders_pipeline_v1.0.0.json",
       "status": "rolled_back",
       "rolled_back_at": "2026-11-23T12:13:26.484239"
+    },
+    "uci_adult_ingest": {
+      "version": "1.0.0",
+      "deployed_at": "2026-12-01T10:16:56.621121",
+      "artifact_path": "environments/uat/pipelines/uci_adult_ingest_v1.0.0.json",
+      "status": "deployed"
     }
   },
-  "deployment_count": 2,
-  "last_deployment": "2026-11-23T12:13:26.483914"
+  "deployment_count": 12,
+  "last_deployment": "2026-12-01T10:16:56.621123"
 }

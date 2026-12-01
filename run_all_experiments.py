@@ -123,6 +123,22 @@ class ExperimentRunner:
                 'description': 'Measures EADF LOC/complexity; other approaches are hard-coded estimates',
                 'duration': '~5s',
                 'category': 'Advanced Features'
+            },
+            {
+                'id': 12,
+                'name': 'Public Dataset Promotion',
+                'file': 'experiments/12_public_dataset_promotion.py',
+                'description': 'End-to-end DEV->SIT->UAT->PROD promotion of a real public dataset (set EADF_DATASET)',
+                'duration': '~10s',
+                'category': 'Evidence & Replication'
+            },
+            {
+                'id': 13,
+                'name': 'Native CI/CD Baseline',
+                'file': 'experiments/13_native_baseline.py',
+                'description': 'Generates native GitHub Actions/Azure Pipelines config to quantify duplication vs. EADF',
+                'duration': '~5s',
+                'category': 'Evidence & Replication'
             }
         ]
         

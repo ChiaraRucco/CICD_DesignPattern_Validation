@@ -1,0 +1,27 @@
+{
+  "project": "eadf-sim",
+  "version": "1.0.0",
+  "datasets": {
+    "default": {
+      "name": "uci_adult",
+      "status": "success",
+      "full_4env_promotion": true
+    }
+  },
+  "experiments": [
+    {
+      "id": 12,
+      "name": "Public Dataset Promotion",
+      "success": true
+    },
+    {
+      "id": 13,
+      "name": "Native CI/CD Baseline",
+      "success": true
+    }
+  ],
+  "summary": {
+    "duplication_factor": 0.99
+  },
+  "generated": "2026-12-01T10:16:56.651915"
+}
